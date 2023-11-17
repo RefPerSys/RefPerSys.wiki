@@ -1,4 +1,4 @@
-Welcome to the RefPerSys wiki!
+# Welcome to the RefPerSys wiki!
 
 Seeking partners and contributors in Europe.
 
